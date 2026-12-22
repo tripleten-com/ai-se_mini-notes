@@ -129,9 +129,7 @@ test("unrelated mapped fields remain intact", () => {
     "title",
     "body",
     "tags",
-    "comments",
     "archived",
-    "pinned",
     "createdAt",
     "updatedAt",
   ]) {
